@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Commandes Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📱 Dashboard Commandes WhatsApp</h1>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Commandes Total</h3>
+                    <span id="total-commandes">0</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Chiffre d'Affaires</h3>
+                    <span id="chiffre-affaires">0€</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="commandes-list">
+            <h2>📦 Dernières Commandes</h2>
+            <div id="liste-commandes" class="commandes-container">
+                <!-- Les commandes apparaîtront ici -->
+            </div>
+        </section>
+
+        <div class="actions">
+            <button id="rafraichir" class="btn-primary">🔄 Actualiser</button>
+            <button id="test-commande" class="btn-secondary">🧪 Ajouter Commande Test</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
